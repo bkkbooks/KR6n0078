@@ -1,0 +1,148 @@
+canonical_identifier: bkk:krp/KR6n0078/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0078/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 顯揚聖教論頌
+  identifiers:
+    krp: KR6n0078
+    cbeta: T31n1603
+    cbeta_old_id: T31n1603
+    authorityid: CA0003554
+    json_key: T1603
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1603.xml
+    old_id: T31n1603
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0078_000-T.yaml, hash: 'sha256:c754abf3806d31d4e38cba4f547d19abfa612b7b51b079b525c15277e0989c4a'}
+  - {seq: 1, filename: KR6n0078_001-T.yaml, hash: 'sha256:d9462aade1cb5373dcd3222595d49daf50ce837adfa45f108a67fc38a37729df'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0078_000-T.markers.yaml, hash: 'sha256:4e46932992f276933a316dc8b6df0719276a99a7127af2159964f65a20bb08ad'}
+  - {seq: 1, role: markers, filename: assets/KR6n0078_001-T.markers.yaml, hash: 'sha256:2581c06fca4d9ac0b8ffe363792433885d6a7fda020bae503c8660b873464844'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5162
+  label: 顯揚聖教論頌
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 1 攝事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-2
+    span:
+    - body
+    - 631
+    - 631
+  label: 2 攝淨義品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-3
+    span:
+    - body
+    - 1057
+    - 1057
+  label: 3 成善巧品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-4
+    span:
+    - body
+    - 1563
+    - 1563
+  label: 4 成無常品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-5
+    span:
+    - body
+    - 2039
+    - 2039
+  label: 5 成苦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-6
+    span:
+    - body
+    - 2444
+    - 2444
+  label: 6 成空品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-7
+    span:
+    - body
+    - 2909
+    - 2909
+  label: 7 成無性品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-8
+    span:
+    - body
+    - 3395
+    - 3395
+  label: 8 成現觀品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-9
+    span:
+    - body
+    - 3901
+    - 3901
+  label: 9 成瑜伽品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-10
+    span:
+    - body
+    - 3987
+    - 3987
+  label: 10 成不思議品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0078_T_001-mulu-11
+    span:
+    - body
+    - 4194
+    - 4194
+  label: 11 攝勝決擇品
+  type: mulu
+  level: 1
+hash: sha256:04e56a4aaceed79474b4d9f42ae0800049a26df729886c415ebf11880c143599
