@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0078_000.yaml, hash: 'sha256:c754abf3806d31d4e38cba4f547d19abfa612b7b51b079b525c15277e0989c4a'}
-  - {seq: 1, filename: KR6n0078_001.yaml, hash: 'sha256:40370e04768f4e856a3827d89b49872b6516366d99eed35a98bb4fc1fb43d47c'}
+  - {seq: 1, filename: KR6n0078_001.yaml, hash: 'sha256:d9462aade1cb5373dcd3222595d49daf50ce837adfa45f108a67fc38a37729df'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6n0078_001.markers.yaml, hash: 'sha256:e7f0c5c33c1dca41dead42b836819c5ad943ca92be80adb58378855aab932d62'}
+  - {seq: 0, role: markers, filename: assets/KR6n0078_000.markers.yaml, hash: 'sha256:d85358c0fd45dc5430740fb77f8c9404bb889433b35b224c831ed22145c61dc9'}
+  - {seq: 1, role: markers, filename: assets/KR6n0078_001.markers.yaml, hash: 'sha256:07198a9610a64b6e7c19f54dfaa97d53f0e96e216eee1e2e97626dca5e182fe8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -155,7 +156,4 @@ table_of_contents:
   label: 11 攝勝決擇品
   type: mulu
   level: 1
-hash: sha256:54c4efe509da401a97da850dd626819328770b4202236f7dd920453b58a901fe
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e3dc807cc78d20b182aa03eeabd562413efb7c6547e470b1333f3b282b6b2b99
