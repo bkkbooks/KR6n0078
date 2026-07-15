@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0078/v1
 canonical_location: https://kanripo.org/bkk/KR6n0078/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 顯揚聖教論頌
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0078_000.yaml, hash: 'sha256:c754abf3806d31d4e38cba4f547d19abfa612b7b51b079b525c15277e0989c4a'}
-  - {seq: 1, filename: KR6n0078_001.yaml, hash: 'sha256:d9462aade1cb5373dcd3222595d49daf50ce837adfa45f108a67fc38a37729df'}
+  - {seq: 1, filename: KR6n0078_001.yaml, hash: 'sha256:f84b871dbac580d0495f69ef5228e656322119e130188244839e53c65702da45'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0078_000.markers.yaml, hash: 'sha256:d85358c0fd45dc5430740fb77f8c9404bb889433b35b224c831ed22145c61dc9'}
-  - {seq: 1, role: markers, filename: assets/KR6n0078_001.markers.yaml, hash: 'sha256:07198a9610a64b6e7c19f54dfaa97d53f0e96e216eee1e2e97626dca5e182fe8'}
+  - {seq: 1, role: markers, filename: assets/KR6n0078_001.markers.yaml, hash: 'sha256:24bbc6640fcf5f31915b2ea4fe7add0168252f38e4790d1c1786cbe0085402a2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -156,4 +156,7 @@ table_of_contents:
   label: 11 攝勝決擇品
   type: mulu
   level: 1
-hash: sha256:e3dc807cc78d20b182aa03eeabd562413efb7c6547e470b1333f3b282b6b2b99
+hash: sha256:870dc550e025f54f78e227910cfef184630f781e3f38b49f30a99e1bb42da845
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
